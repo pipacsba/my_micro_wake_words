@@ -1,5 +1,4 @@
 {
-    "description": "Sam Snow Personalized - 30 samples - 98.15% AVR - Strong recall at high cutoff",
     "type": "micro",
     "wake_word": "Hey Sam Snow",
     "author": "Tater Totterson",
