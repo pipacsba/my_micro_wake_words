@@ -1,4 +1,10 @@
 # Oké Nenszi — microWakeWord model
+20k steps • 59.4 KB
+TFLite Benchmark (threshold: 0.32)
+Recall   87.2%
+FA/hour   1.13
+Recall is measured in hard conditions — quiet-room performance runs far higher.
+
 Downloaded from https://microwakeword.com
 
 ## What's in this ZIP
